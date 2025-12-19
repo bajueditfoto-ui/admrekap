@@ -1,0 +1,7 @@
+{
+  "name": "Rekapan Admin Pro belum jadi ",
+  "description": "A professional, high-performance sales recap system with AI receipt scanning and complex Excel export capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
